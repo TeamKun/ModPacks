@@ -1688,6 +1688,14 @@
         "ignore": false
     },
     {
+        "modid": "damagevignette",
+        "license": "MIT",
+        "url": "https://modrinth.com/mod/damagevignette",
+        "authors": "Octol1ttle",
+        "displayName": "DamageVignette",
+        "ignore": false
+    },
+    {
         "modid": "darkness",
         "license": "LGPL-3.0",
         "url": "",
