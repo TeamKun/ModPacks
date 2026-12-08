@@ -1688,6 +1688,14 @@
         "ignore": false
     },
     {
+        "modid": "damagevignette",
+        "license": "MIT",
+        "url": "https://modrinth.com/mod/damagevignette",
+        "authors": "Octol1ttle",
+        "displayName": "DamageVignette",
+        "ignore": false
+    },
+    {
         "modid": "darkness",
         "license": "LGPL-3.0",
         "url": "",
@@ -2597,6 +2605,14 @@
         "url": "https://www.curseforge.com/minecraft/mc-mods/first-person-model-compat",
         "authors": "kaokod",
         "displayName": "fpm_x_compat",
+        "ignore": false
+    },
+    {
+        "modid": "fpvtoys",
+        "license": "All Rights Reserved",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/fpv-toys",
+        "authors": "sebasro9",
+        "displayName": "FPV Toys",
         "ignore": false
     },
     {
@@ -4088,6 +4104,14 @@
         "ignore": false
     },
     {
+        "modid": "mezz_config",
+        "license": "MIT",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/mezzconfig",
+        "authors": "mezz",
+        "displayName": "MezzConfig",
+        "ignore": false
+    },
+    {
         "modid": "midnight_madness",
         "license": "All Rights Reserved",
         "url": "",
@@ -5528,6 +5552,14 @@
         "ignore": false
     },
     {
+        "modid": "sbw_mavic_extender",
+        "license": "GPL-3.0",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/sbw-mavic-drone-range-extender",
+        "authors": "MisterNorwood",
+        "displayName": "[SBW] Mavic Drone range extender",
+        "ignore": false
+    },
+    {
         "modid": "scguns",
         "license": "GPL-3.0",
         "url": "https://www.curseforge.com/minecraft/mc-mods/scorched-guns",
@@ -5797,6 +5829,14 @@
         "url": "https://www.curseforge.com/minecraft/mc-mods/show-me-what-you-got",
         "authors": "Apace",
         "displayName": "Show Me What You Got",
+        "ignore": false
+    },
+    {
+        "modid": "snassets_particles",
+        "license": "All Rights Reserved",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/snassets-library-particles",
+        "authors": "Mr_Mulle",
+        "displayName": "SnAssets Library - Particles",
         "ignore": false
     },
     {
@@ -6240,6 +6280,14 @@
         "ignore": false
     },
     {
+        "modid": "tacz_dynamic_bulletholes",
+        "license": "All Rights Reserved",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/tacz-dynamic-bullet-holes",
+        "authors": "Mr_Mulle, Alfr3XD",
+        "displayName": "[TaCZ] Dynamic Bullet Holes",
+        "ignore": false
+    },
+    {
         "modid": "tacz_fallout",
         "license": "All Rights Reserved",
         "url": "https://www.curseforge.com/minecraft/mc-mods/tacz-fallout-gunpack",
@@ -6269,6 +6317,14 @@
         "url": "",
         "authors": "Raiiiden",
         "displayName": "TaCZ: Additions",
+        "ignore": false
+    },
+    {
+        "modid": "taczso",
+        "license": "All Rights Reserved",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/tacz-scope-overhaul",
+        "authors": "Raiiiden",
+        "displayName": "TaCZ: Scope Overhaul",
         "ignore": false
     },
     {
