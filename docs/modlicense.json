@@ -2264,6 +2264,14 @@
         "ignore": false
     },
     {
+        "modid": "extermination",
+        "license": "Academic Free License v3.0",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/extermination",
+        "authors": "User, MCreator",
+        "displayName": "Extermination",
+        "ignore": false
+    },
+    {
         "modid": "extra_keybinds",
         "license": "MIT",
         "url": "https://www.curseforge.com/minecraft/mc-mods/extra-keybinds",
@@ -5520,6 +5528,14 @@
         "ignore": false
     },
     {
+        "modid": "scguns",
+        "license": "GPL-3.0",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/scorched-guns",
+        "authors": "ribs",
+        "displayName": "Scorched Guns",
+        "ignore": false
+    },
+    {
         "modid": "screenshot_viewer",
         "license": "MIT",
         "url": "https://www.curseforge.com/minecraft/mc-mods/screenshot-viewer",
@@ -6637,6 +6653,14 @@
         "url": "https://www.curseforge.com/minecraft/mc-mods/trinkets",
         "authors": "EmilyPloszaj",
         "displayName": "Trinkets",
+        "ignore": false
+    },
+    {
+        "modid": "tripode",
+        "license": "All Rights Reserved",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/ground-zero-tripods",
+        "authors": "daDjo",
+        "displayName": "Le Tripode",
         "ignore": false
     },
     {
