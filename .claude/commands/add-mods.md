@@ -51,6 +51,7 @@ npm run generate
 - `scripts/mods/` 内のJARを処理
 - Claritas.jar でgroup情報を取得し、mods.toml からmodid等を読み取る
 - 結果は `scripts/output/` に `.link.json` として出力される
+- mods.toml のライセンス表記は参考値として扱う。最終的なライセンスの判定は「ライセンス確認と PR 作成の判断」に従う
 
 ### 6. modlicense.json の更新
 抽出したメタデータとDL結果を統合して `docs/modlicense.json` を更新する：
@@ -64,6 +65,8 @@ node scripts/update-modlicense.js
 ```bash
 cp scripts/check-result.json "D:/Users/Owner/Downloads/check-result.json"
 ```
+
+スクリプトが mods.toml から入れたライセンス値は、「ライセンス確認と PR 作成の判断」での確認結果と照らし合わせ、食い違う場合は確認結果に合わせて直す。確認できていない値を推測で埋めない。
 
 ### 7. 検証
 - JSONの妥当性を検証する：
@@ -79,11 +82,21 @@ cp scripts/check-result.json "D:/Users/Owner/Downloads/check-result.json"
 - `scripts/output/*.link.json`
 - `scripts/mods/*.jar`（DLしたJARファイル）
 
-### 9. 結果報告
-追加・更新したMODの一覧を表形式で報告する：
+### 9. 結果報告と承認待ち
+追加・更新したMODの一覧を表形式で報告し、ユーザーの承認を待つ（コミット・push・PR 作成はまだ行わない）：
 
-| MOD名 | modid | ライセンス | URL | 状態（新規/更新/既存） |
-|-------|-------|----------|-----|---------------------|
+| MOD名 | modid | URL | 判定したライセンス | 根拠にした文面 | 不明な点 | 要確認かどうか | 状態（新規/更新/既存） |
+|-------|-------|-----|------------------|--------------|---------|--------------|---------------------|
+
+## ライセンス確認と PR 作成の判断
+
+- mods.toml のライセンス表記だけで判断しない。配布サイト (CurseForge 等) の License 欄・説明文・リンク先のライセンス文書も読む。
+- 次のいずれかに当てはまる MOD は「要確認」とする。
+  - ライセンスの記載がない、Custom License で本文が読めない、mods.toml と配布サイトで食い違う
+  - 動画撮影・配信・収益化の可否が読み取れない、または条件付き
+- 常に、コミット・push・PR 作成の前に、全 MOD の一覧 (MOD 名 / URL / 判定したライセンス / 根拠にした文面 / 不明な点 / 要確認かどうか) をユーザーに提示して承認を待つ。全件が明確な場合も同じ。
+- PR を作るかどうか、どの MOD を含めるかはユーザーが確認して決める。指示があるまで PR は作らない。
+- 推測でライセンスを埋めない。
 
 ## 注意事項
 - Playwright が未インストールの場合は `npx playwright install chromium` を先に実行する
