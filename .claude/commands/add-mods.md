@@ -1,6 +1,6 @@
 # MODホワイトリスト追加
 
-ユーザーから渡されたDiscordメッセージ（またはテキスト）に含まれるCurseForge URLを抽出し、ヘッド有りブラウザでJARをダウンロードした上で、既存スクリプトを使って `docs/modlicense.json` を更新する。
+ユーザーから渡されたDiscordメッセージ（またはテキスト）に含まれるCurseForge URLを抽出し、配信CDNからJARをダウンロードした上で、既存スクリプトを使って `docs/modlicense.json` を更新する。
 
 ## 入力
 
@@ -27,19 +27,33 @@ $ARGUMENTS
 ]
 ```
 
-### 4. CurseForge からJARをダウンロード（Playwright ヘッド有りブラウザ）
-以下のコマンドでブラウザを起動し、MOD JARファイルを `scripts/mods/` に自動ダウンロードする：
+### 4. CurseForge からJARをダウンロード（cfwidget + 配信CDN）
+CurseForge のページ本体は Cloudflare のボット検証があるため開かない。ファイル一覧は cfwidget、JAR 本体は CurseForge の配信 CDN から取得する。
+
+1. 各 slug のファイル一覧を取得する：
+   ```bash
+   curl -s "https://api.cfwidget.com/minecraft/mc-mods/<slug>"
+   ```
+2. `files` のうち `versions` に `1.20.1` と `Forge` の両方を含むものから、`uploaded_at` が最新のファイルを選ぶ。該当が無ければユーザーに報告し、その MOD は処理しない。
+3. ファイル `id` の末尾3桁とそれより前で分け、CDN から `scripts/mods/` に保存する（例: id `7232063` → `7232/063`、id `10312950` → `10312/950`）：
+   ```bash
+   curl -L -o "scripts/mods/<name>" "https://edge.forgecdn.net/files/<idの末尾3桁より前>/<idの末尾3桁>/<name>"
+   ```
+   - ファイル名に空白や `+` などが含まれる場合は URL エンコードする
+   - 403/404 の場合は、末尾3桁の先頭の 0 を除いた形（`063` → `63`）も試す
+4. 保存したファイルのサイズが cfwidget の `filesize` と一致し、先頭2バイトが `PK` であることを確認する。
+5. `scripts/dl-result.json` を次の形式で作成する（`update-modlicense.js` が slug と JAR の対応付けに使う）：
+   ```json
+   [
+     { "slug": "spell-engine", "file": "spell_engine-forge-1.20.1.jar", "status": "ok" }
+   ]
+   ```
+
+**代替（ユーザーが実行）**: CDN から取得できない場合は、ユーザーに次のコマンドの実行を依頼する。Playwright のヘッド有りブラウザで Cloudflare の検証を通過する処理のため、Claude からは実行しない。完了後、`scripts/dl-result.json` を確認してステップ5から続ける。
 
 ```bash
 node scripts/curseforge-dl.js scripts/check-result.json
 ```
-
-- ヘッド有り（`headless: false`）でChromiumが起動する
-- Cloudflareチャレンジは自動待機する（最大15回リトライ）
-- 1.20.1 Forge向けの最新ファイルを優先してDLする
-- 結果は `scripts/dl-result.json` に保存される
-
-**注意**: ブラウザが開いてDLが完了するまで待機すること。タイムアウトは長めに設定する（600秒）。
 
 ### 5. JARからメタデータを抽出
 ダウンロードしたJARファイルから `mods.toml` を読み取り、modid・ライセンス・作者名などを抽出する：
@@ -99,8 +113,7 @@ cp scripts/check-result.json "D:/Users/Owner/Downloads/check-result.json"
 - 推測でライセンスを埋めない。
 
 ## 注意事項
-- Playwright が未インストールの場合は `npx playwright install chromium` を先に実行する
-- CurseForgeはCloudflare保護があるため、ヘッド有りブラウザでの操作が必須
-- ブラウザDL実行時のBashタイムアウトは `600000`（10分）に設定する
+- CurseForge のページ本体は Cloudflare のボット検証があり、Claude からは開けない。License 欄など cfwidget で取れない情報は、ユーザーに確認を依頼する（確認できるまでは「要確認」とする）
+- `curseforge-dl.js` をユーザーが実行する場合、Playwright が未インストールなら `npx playwright install chromium` を先に実行してもらう
 - modlicense.json のエントリはmodidのアルファベット順を維持する（update-modlicense.js が自動ソートする）
-- `scripts/mods/` ディレクトリが存在しない場合は curseforge-dl.js が自動作成する
+- `scripts/mods/` ディレクトリが存在しない場合は作成する
