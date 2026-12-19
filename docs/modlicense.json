@@ -456,6 +456,14 @@
         "ignore": false
     },
     {
+        "modid": "barbequesdelight",
+        "license": "MIT",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/barbeques-delight",
+        "authors": "Mao, lcy0x1",
+        "displayName": "Barbeque's Delight",
+        "ignore": false
+    },
+    {
         "modid": "bclib",
         "license": "MIT",
         "url": "https://www.curseforge.com/minecraft/mc-mods/bclib",
@@ -869,6 +877,14 @@
         "url": "https://www.curseforge.com/minecraft/mc-mods/camerapture",
         "authors": "chrrrs",
         "displayName": "Camerapture",
+        "ignore": false
+    },
+    {
+        "modid": "camping",
+        "license": "All Rights Reserved",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/lets-do-camping",
+        "authors": "Satisfy, Jason13, and git contributors",
+        "displayName": "Camping",
         "ignore": false
     },
     {
@@ -1816,6 +1832,14 @@
         "ignore": false
     },
     {
+        "modid": "diegesis",
+        "license": "MIT",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/diegesis",
+        "authors": "Pocky",
+        "displayName": "Diegesis",
+        "ignore": false
+    },
+    {
         "modid": "disable_all_but_front_perspective",
         "license": "All Rights Reserved",
         "url": "",
@@ -1853,6 +1877,14 @@
         "url": "https://www.curseforge.com/minecraft/mc-mods/do-api",
         "authors": "Cristelknight, BaumeisterJO",
         "displayName": "[Let's Do] API",
+        "ignore": false
+    },
+    {
+        "modid": "doggytalents",
+        "license": "LGPL-3.0",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/doggy-talents-next",
+        "authors": "dashiedev, mashxp",
+        "displayName": "Doggy Talents Next",
         "ignore": false
     },
     {
@@ -2536,6 +2568,14 @@
         "ignore": false
     },
     {
+        "modid": "fieldguide",
+        "license": "MIT",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/field-guide",
+        "authors": "Evan, Kobber",
+        "displayName": "Field Guide",
+        "ignore": false
+    },
+    {
         "modid": "figura",
         "license": "Polyform-Noncommercial-1.0.0",
         "url": "https://www.curseforge.com/minecraft/mc-mods/figura",
@@ -2549,6 +2589,14 @@
         "url": "https://www.curseforge.com/minecraft/mc-mods/first-person-model",
         "authors": "tr7zw",
         "displayName": "FirstPerson",
+        "ignore": false
+    },
+    {
+        "modid": "fish_n_ships",
+        "license": "All Rights Reserved",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/fish-n-ships",
+        "authors": "Hybrid Labs",
+        "displayName": "Fish N Ships",
         "ignore": false
     },
     {
@@ -3005,6 +3053,22 @@
         "url": "https://www.curseforge.com/minecraft/mc-mods/handcrafted",
         "authors": "Alex Nijjar, Kekie6",
         "displayName": "Handcrafted",
+        "ignore": false
+    },
+    {
+        "modid": "handson_delight",
+        "license": "MIT",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/hands-on-delight",
+        "authors": "Pocky",
+        "displayName": "Hands-On Delight",
+        "ignore": false
+    },
+    {
+        "modid": "hapi",
+        "license": "All Rights Reserved",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/hybrid-api",
+        "authors": "Hybrid Labs",
+        "displayName": "Hybrid API",
         "ignore": false
     },
     {
@@ -4461,6 +4525,14 @@
         "url": "https://www.curseforge.com/minecraft/mc-mods/myths-n-legends",
         "authors": "oVinter",
         "displayName": "Myths & Legends",
+        "ignore": false
+    },
+    {
+        "modid": "naturalist",
+        "license": "Custom License",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/naturalist",
+        "authors": "crispytwig, Starfish Studios",
+        "displayName": "Naturalist",
         "ignore": false
     },
     {
@@ -7072,6 +7144,14 @@
         "ignore": false
     },
     {
+        "modid": "weatherglass",
+        "license": "PolyForm Shield License 1.0.0",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/weather-glass",
+        "authors": "DuffoPuffo",
+        "displayName": "Weather Glass",
+        "ignore": false
+    },
+    {
         "modid": "webdisplays",
         "license": "MIT",
         "url": "https://www.curseforge.com/minecraft/mc-mods/webdisplays",
@@ -7205,6 +7285,14 @@
         "url": "https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map",
         "authors": "xaero96",
         "displayName": "Xaero",
+        "ignore": false
+    },
+    {
+        "modid": "xercapaint",
+        "license": "GPL-3.0",
+        "url": "https://www.curseforge.com/minecraft/mc-mods/joy-of-painting",
+        "authors": "xerca",
+        "displayName": "Joy of Painting",
         "ignore": false
     },
     {
